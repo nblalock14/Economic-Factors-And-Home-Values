@@ -18,7 +18,7 @@ DS 201: Final Project | Lafayette College
 
 ## Introduction
 
-Residential real estate is an important part of the U.S. economy and household wealth. Housing values vary substantially across states and over time, making it important to understand which economic conditions are associated with those differences.
+Residential real estate is an important part of the United States economy and household wealth. Housing values vary substantially across states and over time, making it important to understand which economic conditions are associated with those differences.
 
 **Research question:** Which economic factors are most predictive of residential real estate values across the United States?
 
