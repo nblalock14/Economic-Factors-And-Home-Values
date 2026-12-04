@@ -154,8 +154,8 @@ Future research could incorporate county- or metropolitan-level data, inflation-
 | Code and complete analysis | [Jupyter notebook](./Data_Science_Final_Project_%284%29.ipynb) |
 | Run the code in the cloud | [Open in Google Colab](https://colab.research.google.com/drive/1OyvM4GnQaBdmKunI9CTl_w1Fcwr-t9m8) |
 | GitHub Pages website | [Project website](https://nblalock14.github.io/Economic-Factors-And-Home-Values/) — pending publication |
-| Tutorial video | YouTube link to be added |
-| Presentation video | YouTube link to be added |
+| Tutorial video | https://youtu.be/SW03CgKX8GU |
+| Presentation video | https://youtu.be/9Ah6nn4RpQs |
 
 ### Reproducing the Analysis
 
